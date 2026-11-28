@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guanxiang — A considered reading of your birth chart</title>
+<meta name="description" content="Guanxiang turns your birth date and hour into a structured Four Pillars report: chart, five-element balance, hexagram, and a practical action list. $4.90 per reading.">
+<style>
+:root{--paper:#f7f3ea;--card:#fffdf7;--ink:#241c14;--muted:#7d6b52;--line:#e4d8c2;--accent:#8c2f2f;--gold:#b08d57}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.7;
+background-image:radial-gradient(1100px 520px at 82% -8%,rgba(176,141,87,.12),transparent 60%),radial-gradient(800px 460px at -8% 18%,rgba(140,47,47,.06),transparent 60%)}
+a{color:inherit}
+.wrap{width:min(1000px,92vw);margin:0 auto}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(247,243,234,.9);backdrop-filter:blur(6px);z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:10px;letter-spacing:1px;font-size:18px;text-decoration:none}
+.seal{width:30px;height:30px;border:1px solid var(--accent);color:var(--accent);border-radius:6px;display:grid;place-items:center;font-size:17px}
+nav{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+nav a{text-decoration:none}
+nav a:hover{color:var(--accent)}
+.hero{padding:80px 0 58px;text-align:center}
+.eyebrow{color:var(--gold);letter-spacing:5px;font-size:11px;margin:0 0 18px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.25;margin:0 0 20px;font-weight:500;letter-spacing:.5px}
+.lede{max-width:640px;margin:0 auto;color:var(--muted);font-size:16px}
+.price{display:inline-flex;align-items:center;gap:14px;margin-top:26px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:14px}
+.price b{color:var(--accent);font-size:17px}
+.cta{display:flex;justify-content:center;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:11px;text-decoration:none;font-size:15px;letter-spacing:.6px}
+.btn.solid{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--line);background:transparent}
+section{padding:8px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 34px;margin:22px 0;box-shadow:0 10px 36px rgba(80,60,30,.05)}
+h2{font-size:24px;margin:0 0 6px;font-weight:500;letter-spacing:.4px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid3 h3{font-size:15px;margin:0 0 6px;color:var(--accent);letter-spacing:.4px}
+.grid3 p{margin:0;font-size:14px;color:#4a3b2a}
+.steps{counter-reset:s;display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s;padding-left:44px;position:relative;font-size:15px;color:#3a2c1d}
+.steps li:before{content:counter(s);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:#f3ead9;color:var(--accent);display:grid;place-items:center;font-size:13px}
+ul.plain{margin:0;padding-left:18px;font-size:15px;color:#3a2c1d}
+ul.plain li{margin:7px 0}
+ul.plain b{font-weight:600}
+blockquote{margin:0;padding:16px 20px;border-left:3px solid var(--gold);background:#faf5e9;border-radius:0 8px 8px 0;font-size:15px;color:#3a2c1d}
+.faq h3{font-size:15px;margin:18px 0 4px}
+.faq p{margin:0;font-size:14px;color:#4a3b2a}
+.note{font-size:12px;color:var(--muted);line-height:1.8}
+footer{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 44px;font-size:12px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{margin-right:14px}
+@media(max-width:760px){.grid3{grid-template-columns:1fr}.card{padding:22px 18px}.hero{padding:56px 0 36px}nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/"><span class="seal">观</span> Guanxiang</a>
+  <nav><a href="#how">How it works</a><a href="#report">What you get</a><a href="#faq">FAQ</a><a href="sample.html">Sample report</a></nav>
+</div></header>
+
+<main>
+<div class="wrap">
+  <section class="hero">
+    <p class="eyebrow">FOUR PILLARS · FIVE ELEMENTS · HEXAGRAM</p>
+    <h1>A considered reading<br>of your birth chart.</h1>
+    <p class="lede">Guanxiang turns your birth date and hour into a structured report — your chart, your element balance, a hexagram, and a short list of things worth paying attention to. Written for reflection, not prediction.</p>
+    <div class="price"><b>$4.90</b> per reading · one-time · no subscription</div>
+    <div class="cta">
+      <a class="btn solid" href="sample.html">Read a sample report</a>
+      <a class="btn ghost" href="#how">See how it works</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>What this is — and what it isn't</h2>
+    <p class="sub">A cultural product, built on traditional Chinese metaphysics. We are deliberate about the limits.</p>
+    <div class="grid3">
+      <div>
+        <h3>The chart</h3>
+        <p>Your Four Pillars (year, month, day, hour) are calculated from your birth date and time, with the five-element balance and a hexagram drawn from the same data.</p>
+      </div>
+      <div>
+        <h3>The report</h3>
+        <p>Seven short sections: chart overview, temperament, work and money, relationships, health and rest, the year ahead, and a concrete action list.</p>
+      </div>
+      <div>
+        <h3>The stance</h3>
+        <p>No predictions, no rituals, no promises to change your luck. It is a structured prompt for reflection — entertainment and cultural interest.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="card">
+    <h2>How it works</h2>
+    <p class="sub">About two minutes, start to finish.</p>
+    <ol class="steps">
+      <li><b>Enter your birth details</b> — date, hour, and optionally a name and the one question on your mind.</li>
+      <li><b>See your chart free</b> — the four pillars, element balance, and hexagram are shown before any payment.</li>
+      <li><b>Unlock the full report for $4.90</b> — one payment, one report. Reopening the same reading never charges again.</li>
+    </ol>
+  </section>
+
+  <section id="report" class="card">
+    <h2>What you get</h2>
+    <p class="sub">Every report covers the same seven sections.</p>
+    <ul class="plain">
+      <li><b>Chart overview</b> — your four pillars, day master, and element counts.</li>
+      <li><b>Temperament and strengths</b> — what your day master suggests about how you work and decide.</li>
+      <li><b>Work and money</b> — suitable directions, and where effort is likely to compound.</li>
+      <li><b>Relationships and family</b> — patterns worth noticing, in plain language.</li>
+      <li><b>Health and rest</b> — lifestyle notes only, never medical advice.</li>
+      <li><b>The year ahead</b> — themes, not events.</li>
+      <li><b>Action list</b> — three concrete things to try this month.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>An excerpt</h2>
+    <p class="sub">From a sample reading (fictional profile, used for illustration).</p>
+    <blockquote>
+      “Metal day master, weak in a strong season. You are quick to decide and slow to explain the decision — which reads as confidence until it reads as distance. The useful move this year is not to soften the judgement, but to say the reasoning out loud one step earlier.”
+    </blockquote>
+  </section>
+
+  <section id="faq" class="card faq">
+    <h2>Questions</h2>
+    <h3>Is this fortune-telling?</h3>
+    <p>It is a cultural reading based on traditional Four Pillars and hexagram frameworks. We present it as entertainment and a prompt for reflection. It does not predict events and cannot tell you what will happen.</p>
+    <h3>Do you guarantee an outcome?</h3>
+    <p>No. There are no rituals, talismans, or “luck-changing” services, and nothing here is a promise about money, health, or relationships.</p>
+    <h3>What happens to my birth data?</h3>
+    <p>It is used to generate your report and to let you reopen it. We do not sell it. See the <a href="privacy.html">privacy policy</a> for retention and deletion.</p>
+    <h3>Refunds?</h3>
+    <p>If a payment goes through but the report does not unlock, we refund it in full. See <a href="refund.html">refunds</a>.</p>
+    <h3>Do I need an account?</h3>
+    <p>No. Each reading has its own private link. Keep it if you want to reopen the report.</p>
+  </section>
+
+  <p class="note">Guanxiang is operated by Sanming Yunshun Technology Co., Ltd. Content is for entertainment and cultural interest only and is not medical, financial, legal, or relationship advice. If you are unwell, please consult a qualified professional.</p>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <div>© 2026 Guanxiang · Sanming Yunshun Technology Co., Ltd.</div>
+  <div><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="mailto:guanxiang-support@agentmail.to">Contact</a></div>
+</div></footer>
+</body>
+</html>
